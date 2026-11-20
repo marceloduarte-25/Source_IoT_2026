@@ -1138,6 +1138,23 @@ GenerateClassCluster=0
 DocumentUniqueId=NPWWCJXL
 
 [Document65]
+DocumentPath=Schematics\Sheet5_Proteção_Bateria.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=4
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=HLDPGYXC
+
+[Document66]
 DocumentPath=Schematics\Sheet3_Buck.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -1154,7 +1171,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=ZFPNTRHB
 
-[Document66]
+[Document67]
 DocumentPath=Schematics\Sheet4_Carregador_Bateria.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -1170,23 +1187,6 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=GORFYBDW
-
-[Document67]
-DocumentPath=Schematics\Sheet5_Proteção_Bateria.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=4
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=HLDPGYXC
 
 [Document68]
 DocumentPath=Schematics\Sheet6_Power_Path.SchDoc
