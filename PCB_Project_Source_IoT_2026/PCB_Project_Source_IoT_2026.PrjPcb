@@ -1239,6 +1239,23 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=LDYORJIK
 
+[Document71]
+DocumentPath=Libraries\SMBJ6P0CATR.SchLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=NDPDRDTU
+
 [GeneratedDocument1]
 DocumentPath=Project Outputs for PCB_Project_Source_IoT_2026\Design Rule Check - PCB1.html
 DItemRevisionGUID=
