@@ -1070,7 +1070,7 @@ GenerateClassCluster=0
 DocumentUniqueId=CDEGTGOF
 
 [Document61]
-DocumentPath=Layout\PCB1.PcbDoc
+DocumentPath=Release01\Marcelo_PCB.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
